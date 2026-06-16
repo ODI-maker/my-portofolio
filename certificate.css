@@ -1,0 +1,30 @@
+/*  KUSTOMISASI SCROLLBAR  */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #001220; /* Navy Gelap khas Red Bull */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #e10600; /* Racing Red */
+    border-radius: 4px;
+    border: 2px solid #001220;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #fcd116; /* Bull Yellow saat di-hover */
+}
+
+/* (Efek saat tulisan di-blok/highlight) */
+::selection {
+    background-color: #e10600; /* Background jadi merah */
+    color: #ffffff;            /* Teks jadi putih */
+}
+
+/*  (Opsional: Kelas kustom buatan sendiri) */
+.f1-card-glow:hover {
+    box-shadow: 0 0 15px rgba(252, 209, 22, 0.2);
+    transition: all 0.3s ease;
+}

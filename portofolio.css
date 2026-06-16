@@ -1,0 +1,24 @@
+/* KUSTOMISASI SCROLLBAR UNTUK BERANDA */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #001220;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #e10600; /* Racing Red */
+    border-radius: 0px; /* Sudut tajam agresif */
+    border: 2px solid #001220;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #fcd116; /* Bull Yellow */
+}
+
+/* KUSTOMISASI HIGHLIGHT SELEKSI TEKS */
+::selection {
+    background-color: #e10600;
+    color: #ffffff;
+}
