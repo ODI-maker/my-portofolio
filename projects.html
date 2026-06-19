@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects / Telemetry - Rafly Muzarza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="certificate.css">
+</head>
+<body class="bg-[#001220] text-white font-sans min-h-screen flex flex-col relative">
+
+    <div class="fixed top-0 left-0 w-1.5 h-full bg-[#e10600] z-50"></div>
+    <div class="fixed top-0 left-1.5 w-1 h-full bg-[#fcd116] z-50"></div>
+
+    <header class="fixed top-0 w-full bg-[#001424]/90 backdrop-blur-sm px-10 py-5 z-40 border-b border-slate-800 pl-14">
+        <nav class="flex justify-between items-center max-w-6xl mx-auto">
+            <a href="index.html" class="text-sm font-black text-[#fcd116] uppercase tracking-wider hover:text-white transition-colors duration-300 italic flex items-center gap-2">
+                &larr; Return to Pit Wall
+            </a>
+            <ul class="flex gap-8 list-none font-mono text-xs uppercase tracking-widest">
+                <li><a href="index.html" class="text-slate-400 hover:text-[#fcd116] transition-colors">About</a></li>
+                <li><a href="index.html" class="text-slate-400 hover:text-[#fcd116] transition-colors">Skills</a></li>
+                <li><a href="projects.html" class="text-[#fcd116]">Projects</a></li>
+                <li><a href="certificates.html" class="text-slate-400 hover:text-[#fcd116] transition-colors">Certificates</a></li>
+                <li><a href="portofolio.html#contact" class="text-slate-400 hover:text-[#fcd116] transition-colors">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="flex-grow max-w-6xl mx-auto px-10 pt-32 pb-24 w-full pl-14">
+
+        <div class="mb-12 border-l-4 border-[#e10600] pl-5">
+            <span class="text-xs font-bold tracking-widest text-[#fcd116] uppercase font-mono">// Full Telemetry Log</span>
+            <h1 class="text-4xl font-black text-white uppercase tracking-tight mt-1">
+                All <span class="text-[#e10600]">Projects</span>
+            </h1>
+            <p class="text-slate-400 font-mono text-sm mt-2 max-w-2xl leading-relaxed">
+                Rekam jejak lengkap seluruh project yang pernah dibangun, dari race pertama hingga sesi terbaru.
+            </p>
+        </div>
+
+        <!-- ====================================================== -->
+        <!-- TEMPLATE PROJECT CARD                                   -->
+        <!-- Mau nambah project baru? Copy 1 blok <div class="bg-..."> -->
+        <!-- ini (dari komentar START sampai END), paste di bawah     -->
+        <!-- card terakhir, lalu ganti teks & gambarnya.               -->
+        <!-- ====================================================== -->
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- PROJECT CARD START -->
+            <div class="bg-[#00192f] border border-slate-800 hover:border-[#fcd116] transition-all duration-300 group relative f1-card-glow flex flex-col">
+                <div class="absolute top-0 right-0 w-2 h-2 bg-[#e10600]"></div>
+
+                <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-800">
+                    <img src="banner.jpg" alt="Hoopla Movie Landing Platform" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-[10px] font-bold tracking-widest text-[#fcd116] uppercase font-mono bg-[#001424] px-2 py-1 border border-slate-800 w-fit">HTML, CSS, JS</span>
+                    <h3 class="text-white font-extrabold text-lg mt-3 mb-2 uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">Hoopla Movie Landing Platform</h3>
+                    <p class="text-slate-400 text-xs font-mono leading-relaxed flex-grow">
+                        Pengembangan platform landing page streaming film responsif menggunakan vanilla HTML, CSS, dan JavaScript. Mengimplementasikan efek glitch teks dinamis dan animasi overlay pada tombol registrasi.
+                    </p>
+                </div>
+            </div>
+            <!-- PROJECT CARD END -->
+
+            <!-- PROJECT CARD START -->
+            <div class="bg-[#00192f] border border-slate-800 hover:border-[#fcd116] transition-all duration-300 group relative f1-card-glow flex flex-col">
+                <div class="absolute top-0 right-0 w-2 h-2 bg-[#e10600]"></div>
+
+                <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80" alt="Python Data Algorithms" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-70 group-hover:opacity-100">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-[10px] font-bold tracking-widest text-[#001220] uppercase font-mono bg-[#fcd116] px-2 py-1 w-fit">Python</span>
+                    <h3 class="text-white font-extrabold text-lg mt-3 mb-2 uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">Python Data Algorithms & Logic Solver</h3>
+                    <p class="text-slate-400 text-xs font-mono leading-relaxed flex-grow">
+                        Rancangan program algoritma dasar menggunakan Python untuk pemrosesan manipulasi data. Mengimplementasikan struktur kontrol perulangan, pengondisian, dan teknik slicing data.
+                    </p>
+                </div>
+            </div>
+            <!-- PROJECT CARD END -->
+
+            <!--
+            CONTOH CARD KOSONG UNTUK PROJECT BARU :
+
+            <div class="bg-[#00192f] border border-slate-800 hover:border-[#fcd116] transition-all duration-300 group relative f1-card-glow flex flex-col">
+                <div class="absolute top-0 right-0 w-2 h-2 bg-[#e10600]"></div>
+                <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-800">
+                    <img src="GANTI_GAMBAR.jpg" alt="Nama Project" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <span class="text-[10px] font-bold tracking-widest text-[#fcd116] uppercase font-mono bg-[#001424] px-2 py-1 border border-slate-800 w-fit">GANTI: TECH STACK</span>
+                    <h3 class="text-white font-extrabold text-lg mt-3 mb-2 uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">GANTI: Nama Project</h3>
+                    <p class="text-slate-400 text-xs font-mono leading-relaxed flex-grow">
+                        GANTI: Deskripsi singkat project ini, dibuat pakai apa, dan fungsinya untuk apa.
+                    </p>
+                </div>
+            </div>
+            -->
+
+        </div>
+
+    </main>
+
+    <footer class="text-center py-6 text-slate-600 border-t border-slate-900 bg-[#001424] font-mono text-xs pl-14">
+        <p>© 2026 Rafly Muzarza. Team Oracle Red Bull Racing Theme Portfolio.</p>
+    </footer>
+
+</body>
+</html>
