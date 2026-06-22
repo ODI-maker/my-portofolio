@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,18 +8,18 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="portofolio.css">
 </head>
+
 <body class="bg-[#001220] text-white font-sans min-h-screen relative">
 
     <header class="fixed top-0 w-full bg-[#001424]/90 backdrop-blur-sm px-6 py-4 z-40 border-b border-slate-800">
         <div class="w-full flex justify-between items-center">
-            
+
             <div class="flex items-center gap-5">
-                <img src="https://www.redbullracing.com/_next/static/media/ORBR_logo_2026.4059dac5.svg" 
-                     alt="Red Bull Racing Logo"
-                     class="h-10 w-auto object-contain select-none">
-                
+                <img src="https://www.redbullracing.com/_next/static/media/ORBR_logo_2026.4059dac5.svg"
+                    alt="Red Bull Racing Logo" class="h-10 w-auto object-contain select-none">
+
                 <div class="h-8 w-[1px] bg-slate-700"></div>
-                
+
                 <span class="text-xl font-black tracking-tight uppercase italic text-white font-sans">
                     MUZARZA <span class="text-[#e10600]">88</span>
                 </span>
@@ -28,44 +29,126 @@
                 <li><a href="#about" class="text-slate-400 hover:text-[#fcd116] transition-colors">About</a></li>
                 <li><a href="#skills" class="text-slate-400 hover:text-[#fcd116] transition-colors">Skills</a></li>
                 <li><a href="#projects" class="text-slate-400 hover:text-[#fcd116] transition-colors">Projects</a></li>
-                <li><a href="certificates.html" class="text-slate-400 hover:text-[#fcd116] transition-colors">Certificates</a></li>
+                <li><a href="certificates.html"
+                        class="text-slate-400 hover:text-[#fcd116] transition-colors">Certificates</a></li>
                 <li><a href="#contact" class="text-slate-400 hover:text-[#fcd116] transition-colors">Contact</a></li>
             </ul>
 
         </div>
     </header>
 
-    <section id="hero" class="min-h-screen flex flex-col justify-center px-10 pt-20 relative overflow-hidden bg-[#001424]">
-        <div class="max-w-4xl">
-            <span class="text-xs font-bold tracking-widest text-[#fcd116] uppercase font-mono border border-[#fcd116] px-3 py-1 w-fit">
-                Status: Active Driver / Informatics Student
-            </span>
-            <h1 class="text-6xl font-black text-white mt-4 tracking-tight uppercase">
-                Rafly <span class="text-[#e10600]">Muzarza</span>
-            </h1>
-            <p class="text-slate-300 text-xl mt-4 max-w-xl font-mono leading-relaxed">
-                Membangun sistem IT dengan kecepatan penuh dan presisi tinggi layaknya pit-stop <span class="text-[#fcd116] font-bold">1.8 detik</span>.
-            </p>
-            <a href="#contact" class="mt-8 px-6 py-3 bg-[#e10600] text-white font-bold w-fit tracking-wider uppercase hover:bg-[#fcd116] hover:text-[#001424] transition-all duration-300 italic block text-center">
-                Connect to Pit Wall &rarr;
-            </a>
+    <section id="hero"
+        class="min-h-screen flex flex-col justify-center px-10 pt-20 relative overflow-hidden bg-[#001424]">
+        <div class="max-w-6xl mx-auto w-full flex flex-col md:flex-row items-center gap-12">
+
+            <!-- Teks kiri -->
+            <div class="flex-1">
+                <span
+                    class="text-xs font-bold tracking-widest text-[#fcd116] uppercase font-mono border border-[#fcd116] px-3 py-1 w-fit">
+                    Status: Informatics Student
+                </span>
+                <h1 class="text-6xl font-black text-white mt-4 tracking-tight uppercase">
+                    Rafly <span class="text-[#e10600]">Muzarza</span>
+                </h1>
+                <p class="text-slate-300 text-xl mt-4 max-w-xl font-mono leading-relaxed">
+                    Membangun sistem IT dengan kecepatan penuh dan presisi tinggi layaknya pit-stop <span
+                        class="text-[#fcd116] font-bold">1.8 detik</span>.
+                </p>
+                <a href="#contact"
+                    class="mt-8 px-6 py-3 bg-[#e10600] text-white font-bold w-fit tracking-wider uppercase hover:bg-[#fcd116] hover:text-[#001424] transition-all duration-300 italic block text-center">
+                    Connect to Pit Wall &rarr;
+                </a>
+            </div>
+
+            <!-- Foto kanan -->
+            <div class="flex-shrink-0 w-72 md:w-80 relative">
+                <div class="absolute inset-0 border-2 border-[#e10600] translate-x-3 translate-y-3"></div>
+                <img src="images/profile.jpg" alt="Rafly Muzarza"
+                    class="relative w-full object-cover object-top transition-all duration-500"
+                    style="aspect-ratio: 3/4;">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#001424] to-transparent h-16"></div>
+            </div>
+
         </div>
     </section>
-    
+
     <section id="about" class="px-10 py-24 bg-[#001220] border-t border-slate-900">
         <div class="max-w-6xl mx-auto">
             <h2 class="text-3xl font-black text-white uppercase tracking-tight mb-6">
                 <span class="text-[#fcd116]">//</span> Driver Bio
             </h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl font-mono text-sm text-slate-300 leading-relaxed">
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl font-mono text-sm text-slate-300 leading-relaxed">
                 <p>
-                    Halo! Saya Rafly, mahasiswa Informatika yang tertarik di bidang <span class="text-[#fcd116] font-bold">Web Development</span> dan <span class="text-cyan-400 font-bold">Cybersecurity</span>. Saya melihat pemrograman seperti balapan F1: setiap baris kode harus efisien, optimal, dan dieksekusi dengan performa maksimal tanpa celah.
+                    Halo! Saya Rafly, mahasiswa Informatika yang tertarik di bidang <span
+                        class="text-[#fcd116] font-bold">Web Development</span> dan <span
+                        class="text-cyan-400 font-bold">Cybersecurity</span>. Saya melihat pemrograman seperti balapan
+                    F1: setiap baris kode harus efisien, optimal, dan dieksekusi dengan performa maksimal tanpa celah.
                 </p>
                 <p class="border-l-2 border-[#e10600] pl-4">
-                    Saat ini saya sedang fokus mengasah skill di dunia IT untuk membangun infrastruktur teknologi yang cepat dan andal. Selalu siap menghadapi tantangan di setiap tikungan industri teknologi.
+                    Saat ini saya sedang fokus mengasah skill di dunia IT untuk membangun infrastruktur teknologi yang
+                    cepat dan andal. Selalu siap menghadapi tantangan di setiap tikungan industri teknologi.
                 </p>
             </div>
+
+            <div class="mt-10 max-w-4xl border-l-4 border-[#fcd116] pl-5">
+                <span class="text-xs font-bold tracking-widest text-[#fcd116] uppercase font-mono">// Education</span>
+
+                <div
+                    class="mt-4 flex flex-col sm:flex-row sm:items-center justify-between bg-[#001424] border border-slate-800 px-6 py-4 hover:border-[#fcd116] transition-colors duration-300">
+                    <div>
+                        <h3 class="text-white font-extrabold uppercase tracking-tight">SMK Negeri 14 Medan</h3>
+                        <p class="text-slate-400 font-mono text-sm mt-1">Multimedia</p>
+                    </div>
+                    <span class="text-[#fcd116] font-mono text-xs uppercase tracking-widest mt-3 sm:mt-0 font-bold">2021
+                        — 2024</span>
+                </div>
+
+                <div
+                    class="mt-3 flex flex-col sm:flex-row sm:items-center justify-between bg-[#001424] border border-slate-800 px-6 py-4 hover:border-[#fcd116] transition-colors duration-300">
+                    <div>
+                        <h3 class="text-white font-extrabold uppercase tracking-tight">Universitas Satya Terra Bhinneka
+                        </h3>
+                        <p class="text-slate-400 font-mono text-sm mt-1">S1 Teknik Informatika</p>
+                    </div>
+                    <span class="text-[#fcd116] font-mono text-xs uppercase tracking-widest mt-3 sm:mt-0 font-bold">2025
+                        — Present</span>
+                </div>
+            </div>
+
+            <div class="mt-10 max-w-4xl border-l-4 border-[#fcd116] pl-5">
+                <span class="text-xs font-bold tracking-widest text-[#fcd116] uppercase font-mono">// Off-Track
+                    Activities</span>
+                <div class="mt-4 flex flex-wrap gap-4">
+                    <div
+                        class="bg-[#001424] border border-slate-800 px-6 py-4 hover:border-[#fcd116] transition-colors duration-300 flex items-center gap-3">
+                        <span class="text-2xl">🎵</span>
+                        <div>
+                            <h3 class="text-white font-extrabold uppercase tracking-tight text-sm">Musik</h3>
+                            <p class="text-slate-400 font-mono text-xs mt-1">Mendengarkan musik</p>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-[#001424] border border-slate-800 px-6 py-4 hover:border-[#fcd116] transition-colors duration-300 flex items-center gap-3">
+                        <span class="text-2xl">📖</span>
+                        <div>
+                            <h3 class="text-white font-extrabold uppercase tracking-tight text-sm">Membaca</h3>
+                            <p class="text-slate-400 font-mono text-xs mt-1">Buku & artikel</p>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-[#001424] border border-slate-800 px-6 py-4 hover:border-[#fcd116] transition-colors duration-300 flex items-center gap-3">
+                        <span class="text-2xl">🏎️</span>
+                        <div>
+                            <h3 class="text-white font-extrabold uppercase tracking-tight text-sm">Formula 1</h3>
+                            <p class="text-slate-400 font-mono text-xs mt-1">Oracle Red Bull Racing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
+
     </section>
 
     <section id="skills" class="px-10 py-24 bg-[#001424] border-t border-slate-900">
@@ -73,11 +156,51 @@
             <h2 class="text-3xl font-black text-white uppercase tracking-tight mb-6">
                 <span class="text-[#fcd116]">//</span> Technical Specs
             </h2>
+
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
             <ul class="flex flex-wrap gap-4 list-none font-mono text-xs font-bold uppercase">
-                <li class="px-5 py-2 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors">HTML</li>
-                <li class="px-5 py-2 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors">CSS</li>
-                <li class="px-5 py-2 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors">JavaScript</li>
-                <li class="px-5 py-2 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors">Tailwind CSS</li>
+                <li
+                    class="px-5 py-3 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors flex items-center gap-2">
+                    <img src="https://cdn.simpleicons.org/html5" alt="HTML" width="18" height="18"> HTML
+                </li>
+                <li
+                    class="px-5 py-3 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors flex items-center gap-2">
+                    <img src="https://shanelonergan.github.io/assets/img/css.png" alt="CSS" width="18" height="18"> CSS
+                </li>
+                <li
+                    class="px-5 py-3 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors flex items-center gap-2">
+                    <img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" width="18" height="18">
+                    JavaScript
+                </li>
+                <li
+                    class="px-5 py-3 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors flex items-center gap-2">
+                    <img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind CSS" width="18" height="18">
+                    Tailwind CSS
+                </li>
+                <li
+                    class="px-5 py-3 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors flex items-center gap-2">
+                    <img src="https://cdn.simpleicons.org/python" alt="Python" width="18" height="18"> Python
+                </li>
+                <li
+                    class="px-5 py-3 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors flex items-center gap-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Adobe_Photoshop_CC_2026_icon.svg/1280px-Adobe_Photoshop_CC_2026_icon.svg.png"
+                        alt="Photoshop" width="18" height="18">
+                    Photoshop
+                </li>
+                <li
+                    class="px-5 py-3 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors flex items-center gap-2">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/056/850/847/small_2x/canva-app-logo-on-a-transparent-background-free-png.png"
+                        alt="Canva" width="18" height="18"> Canva
+                </li>
+                <li
+                    class="px-5 py-3 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors flex items-center gap-2">
+                    <img src="https://cdn.simpleicons.org/figma" alt="Figma" width="18" height="18"> Figma
+                </li>
+                <li
+                    class="px-5 py-3 border border-slate-800 bg-[#001220] text-slate-300 hover:border-[#fcd116] hover:text-[#fcd116] transition-colors flex items-center gap-2">
+                    <img src="images/valorant-logo.PNG" alt="Adobe" width="18" height="18"> Adobe
+                </li>
             </ul>
         </div>
     </section>
@@ -87,46 +210,68 @@
             <h2 class="text-3xl font-black text-white uppercase tracking-tight mb-8">
                 <span class="text-[#fcd116]">//</span> Track Record / Projects
             </h2>
-            
+
             <div class="space-y-6 max-w-4xl">
-                
-                <div class="bg-[#001424] border-l-4 border-[#e10600] border-y border-r border-slate-900 flex flex-col md:flex-row overflow-hidden hover:bg-[#00192f] hover:border-l-[#fcd116] transition-all duration-300 group f1-card-glow">
-                    
+
+                <a href="projecthoopla.html">
+                <div
+                    class="bg-[#001424] border-l-4 border-[#e10600] border-y border-r border-slate-900 flex flex-col md:flex-row overflow-hidden hover:bg-[#00192f] hover:border-l-[#fcd116] transition-all duration-300 group f1-card-glow">
+
                     <div class="md:w-2/5 h-48 md:h-auto relative overflow-hidden bg-slate-950">
-                        <img src="banner.jpg" alt="Hoopla Movie Preview" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100">
-                        <div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-transparent to-[#001424]/80"></div>
+                        <img src="images/project-default.png" alt="Hoopla Movie Preview"
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-transparent to-[#001424]/80">
+                        </div>
                     </div>
 
                     <div class="p-6 md:w-3/5 flex flex-col justify-between">
                         <div>
                             <div class="flex justify-between items-start flex-wrap gap-2">
-                                <h3 class="text-white font-extrabold text-xl uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">
+                                <h3
+                                    class="text-white font-extrabold text-xl uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">
                                     Hoopla Movie Landing Platform
                                 </h3>
-                                <span class="text-[10px] font-mono bg-slate-800 text-slate-300 px-2 py-0.5 uppercase tracking-widest font-bold">HTML, CSS, JS</span>
+                                <span
+                                    class="text-[10px] font-mono bg-slate-800 text-slate-300 px-2 py-0.5 uppercase tracking-widest font-bold">HTML,
+                                    CSS, JS</span>
                             </div>
                             <p class="text-slate-400 font-mono text-sm leading-relaxed mt-3">
-                                Pengembangan platform landing page streaming film responsif menggunakan vanilla HTML, CSS, dan JavaScript. Mengimplementasikan fitur interaktif berupa efek glitch teks dinamis untuk kategori film, transisi animasi overlay pada tombol registrasi, serta optimasi background linear-gradient.
+                                Pengembangan platform landing page streaming film responsif menggunakan vanilla HTML,
+                                CSS, dan JavaScript. Mengimplementasikan fitur interaktif berupa efek glitch teks
+                                dinamis untuk kategori film, transisi animasi overlay pada tombol registrasi, serta
+                                optimasi background linear-gradient.
                             </p>
                         </div>
                     </div>
                 </div>
-                
-                <div class="bg-[#001424] border-l-4 border-[#e10600] border-y border-r border-slate-900 flex flex-col md:flex-row overflow-hidden hover:bg-[#00192f] hover:border-l-[#fcd116] transition-all duration-300 group f1-card-glow">
+                </a>
+
+                <div
+                    class="bg-[#001424] border-l-4 border-[#e10600] border-y border-r border-slate-900 flex flex-col md:flex-row overflow-hidden hover:bg-[#00192f] hover:border-l-[#fcd116] transition-all duration-300 group f1-card-glow">
                     <div class="md:w-2/5 h-48 md:h-auto relative overflow-hidden bg-slate-950">
-                        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80" alt="Python Analytics Preview" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-70 group-hover:opacity-100">
-                        <div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-transparent to-[#001424]/80"></div>
+                        <img src="images/project-default.png"
+                            alt="Python Analytics Preview"
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-70 group-hover:opacity-100">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-transparent to-[#001424]/80">
+                        </div>
                     </div>
                     <div class="p-6 md:w-3/5 flex flex-col justify-between">
                         <div>
                             <div class="flex justify-between items-start flex-wrap gap-2">
-                                <h3 class="text-white font-extrabold text-xl uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">
+                                <h3
+                                    class="text-white font-extrabold text-xl uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">
                                     Python Data Algorithms & Logic Solver
                                 </h3>
-                                <span class="text-[10px] font-mono bg-[#fcd116] text-[#001220] px-2 py-0.5 uppercase tracking-widest font-bold">Python</span>
+                                <span
+                                    class="text-[10px] font-mono bg-[#fcd116] text-[#001220] px-2 py-0.5 uppercase tracking-widest font-bold">Python</span>
                             </div>
                             <p class="text-slate-400 font-mono text-sm leading-relaxed mt-3">
-                                Rancangan program algoritma dasar menggunakan bahasa Python untuk pemrosesan manipulasi data secara presisi. Mengimplementasikan struktur kontrol perulangan (loops), pengondisian, logika list, serta teknik slicing data yang efisien untuk mengoptimalkan performa eksekusi baris kode.
+                                Rancangan program algoritma dasar menggunakan bahasa Python untuk pemrosesan manipulasi
+                                data secara presisi. Mengimplementasikan struktur kontrol perulangan (loops),
+                                pengondisian, logika list, serta teknik slicing data yang efisien untuk mengoptimalkan
+                                performa eksekusi baris kode.
                             </p>
                         </div>
                     </div>
@@ -135,7 +280,8 @@
             </div>
 
             <div class="mt-8 max-w-4xl font-mono text-xs uppercase tracking-wider">
-                <a href="projects.html" class="px-6 py-3 bg-[#e10600] text-white font-bold hover:bg-[#b80500] transition-all duration-300 inline-flex items-center gap-2 group italic">
+                <a href="projects.html"
+                    class="px-6 py-3 bg-[#e10600] text-white font-bold hover:bg-[#b80500] transition-all duration-300 inline-flex items-center gap-2 group italic">
                     See All Telemetry / Projects
                     <span class="transform group-hover:translate-x-1 transition-transform duration-300">&rarr;</span>
                 </a>
@@ -148,10 +294,11 @@
             <h2 class="text-3xl font-black text-white uppercase tracking-tight mb-8 flex items-center gap-3">
                 <span class="text-[#fcd116]">//</span> Certificates
                 <svg class="w-7 h-7 fill-current text-[#fcd116]" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M18 2H6v2H2v3c0 3.19 2.41 5.82 5.5 6.25c.78 1.4 2.14 2.45 3.75 2.7V19H8v3h8v-3h-3.25v-2.8c1.61-.25 2.97-1.3 3.75-2.7c3.09-.43 5.5-3.06 5.5-6.25V4h-4V2zm-11 7H4V6h3v3zm13-3v3h-3V6h3z"/>
+                    <path
+                        d="M18 2H6v2H2v3c0 3.19 2.41 5.82 5.5 6.25c.78 1.4 2.14 2.45 3.75 2.7V19H8v3h8v-3h-3.25v-2.8c1.61-.25 2.97-1.3 3.75-2.7c3.09-.43 5.5-3.06 5.5-6.25V4h-4V2zm-11 7H4V6h3v3zm13-3v3h-3V6h3z" />
                 </svg>
             </h2>
- 
+
             <!-- ====================================================== -->
             <!-- TEMPLATE CERTIFICATE CARD (PREVIEW DI BERANDA)          -->
             <!-- Mau ganti yang tampil di sini? Copy 1 blok               -->
@@ -160,29 +307,52 @@
             <!-- di beranda supaya halaman tidak kepanjangan.              -->
             <!-- Daftar LENGKAP semua sertifikat tetap di certificates.html -->
             <!-- ====================================================== -->
- 
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl">
- 
+
                 <!-- CERTIFICATE CARD START -->
-                <div class="bg-[#001220] border-l-4 border-[#e10600] border-y border-r border-slate-900 p-6 hover:bg-[#00192f] hover:border-l-[#fcd116] transition-all duration-300 group f1-card-glow">
-                    <span class="text-[10px] font-bold tracking-widest text-[#fcd116] uppercase font-mono bg-[#001424] px-2 py-1 border border-slate-800 w-fit inline-block">Verified By: Sololearn</span>
-                    <h3 class="text-white font-extrabold text-lg mt-3 mb-1 uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">Introduction to Python</h3>
-                    <p class="text-slate-400 font-mono text-xs">Desember 2025</p>
+                <div
+                    class="bg-[#001220] border-l-4 border-[#e10600] border-y border-r border-slate-900 hover:bg-[#00192f] hover:border-l-[#fcd116] transition-all duration-300 group f1-card-glow overflow-hidden">
+                    <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-800">
+                        <img src="images/Introduction Python.jpg" alt="Introduction to Python"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <span
+                            class="text-[10px] font-bold tracking-widest text-[#fcd116] uppercase font-mono bg-[#001424] px-2 py-1 border border-slate-800 w-fit inline-block">Verified
+                            By: Sololearn</span>
+                        <h3
+                            class="text-white font-extrabold text-lg mt-3 mb-1 uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">
+                            Introduction to Python</h3>
+                        <p class="text-slate-400 font-mono text-xs">Desember 2025</p>
+                    </div>
                 </div>
                 <!-- CERTIFICATE CARD END -->
- 
+
                 <!-- CERTIFICATE CARD START -->
-                <div class="bg-[#001220] border-l-4 border-[#e10600] border-y border-r border-slate-900 p-6 hover:bg-[#00192f] hover:border-l-[#fcd116] transition-all duration-300 group f1-card-glow">
-                    <span class="text-[10px] font-bold tracking-widest text-[#fcd116] uppercase font-mono bg-[#001424] px-2 py-1 border border-slate-800 w-fit inline-block">Verified By: Kampus</span>
-                    <h3 class="text-white font-extrabold text-lg mt-3 mb-1 uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">Public Speaking Untuk Pemula</h3>
-                    <p class="text-slate-400 font-mono text-xs">November 2025</p>
+                <div
+                    class="bg-[#001220] border-l-4 border-[#e10600] border-y border-r border-slate-900 hover:bg-[#00192f] hover:border-l-[#fcd116] transition-all duration-300 group f1-card-glow overflow-hidden">
+                    <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-800">
+                        <img src="images/Public Speaking Pemula.png" alt="Public Speaking Untuk Pemula"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <span
+                            class="text-[10px] font-bold tracking-widest text-[#fcd116] uppercase font-mono bg-[#001424] px-2 py-1 border border-slate-800 w-fit inline-block">Verified
+                            By: PT. Bicara Official Indonesia</span>
+                        <h3
+                            class="text-white font-extrabold text-lg mt-3 mb-1 uppercase tracking-tight group-hover:text-[#fcd116] transition-colors">
+                            Public Speaking Untuk Pemula</h3>
+                        <p class="text-slate-400 font-mono text-xs">November 2025</p>
+                    </div>
                 </div>
                 <!-- CERTIFICATE CARD END -->
- 
+
             </div>
- 
+
             <div class="mt-8 max-w-4xl font-mono text-xs uppercase tracking-wider">
-                <a href="certificates.html" class="px-6 py-3 bg-[#e10600] text-white font-bold hover:bg-[#b80500] transition-all duration-300 inline-flex items-center gap-2 group italic">
+                <a href="certificates.html"
+                    class="px-6 py-3 bg-[#e10600] text-white font-bold hover:bg-[#b80500] transition-all duration-300 inline-flex items-center gap-2 group italic">
                     See All Trophies / Certificates
                     <span class="transform group-hover:translate-x-1 transition-transform duration-300">&rarr;</span>
                 </a>
@@ -195,19 +365,23 @@
             <h2 class="text-3xl font-black text-white uppercase tracking-tight mb-6">
                 <span class="text-[#fcd116]">//</span> Pit Wall Connection
             </h2>
-            <p class="text-slate-400 font-mono text-sm mb-6">Tertarik untuk berkolaborasi atau melakukan perekrutan? Hubungi saya melalui saluran resmi:</p>
+            <p class="text-slate-400 font-mono text-sm mb-6">Tertarik untuk berkolaborasi atau melakukan perekrutan?
+                Hubungi saya melalui saluran resmi:</p>
             <ul class="list-none space-y-4 font-mono text-sm">
                 <li class="text-slate-300 flex items-center gap-2">
-                    <span class="text-[#e10600] font-bold">[EMAIL]</span> 
-                    <a href="mailto:raflymzr124@gmail.com" class="text-white hover:text-[#fcd116] hover:underline">raflymzr124@gmail.com</a>
+                    <span class="text-[#e10600] font-bold">[EMAIL]</span>
+                    <a href="mailto:raflymzr124@gmail.com"
+                        class="text-white hover:text-[#fcd116] hover:underline">raflymzr124@gmail.com</a>
                 </li>
                 <li class="text-slate-300 flex items-center gap-2">
-                    <span class="text-[#e10600] font-bold">[GITHUB]</span> 
-                    <a href="https://github.com/ODI-maker" target="_blank" class="text-white hover:text-[#fcd116] hover:underline">github.com/ODI-maker</a>
+                    <span class="text-[#e10600] font-bold">[GITHUB]</span>
+                    <a href="https://github.com/ODI-maker" target="_blank"
+                        class="text-white hover:text-[#fcd116] hover:underline">github.com/ODI-maker</a>
                 </li>
                 <li class="text-slate-300 flex items-center gap-2">
-                    <span class="text-[#e10600] font-bold">[LINKEDIN]</span> 
-                    <a href="https://linkedin.com/in/usernamekamu" target="_blank" class="text-white hover:text-[#fcd116] hover:underline">linkedin.com/in/usernamekamu</a>
+                    <span class="text-[#e10600] font-bold">[LINKEDIN]</span>
+                    <a href="https://linkedin.com/in/usernamekamu" target="_blank"
+                        class="text-white hover:text-[#fcd116] hover:underline">linkedin.com/in/usernamekamu</a>
                 </li>
             </ul>
         </div>
@@ -219,4 +393,5 @@
 
     <script src="portofolio.js"></script>
 </body>
+
 </html>
