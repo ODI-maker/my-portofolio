@@ -1,10 +1,6 @@
-// 0. Paksa header selalu di atas dan terlihat
-const header = document.querySelector('header');
-header.style.opacity = '1';
-header.style.zIndex = '9999';
-header.style.position = 'fixed';
-
 // 1. Efek navbar berubah saat di-scroll
+const header = document.querySelector('header');
+
 window.addEventListener('scroll', function () {
     if (window.scrollY > 50) {
         header.style.borderBottom = '1px solid #fcd116';
@@ -14,6 +10,7 @@ window.addEventListener('scroll', function () {
 });
 
 // 2. Efek fade in saat scroll (Intersection Observer)
+// Hanya targetkan section, BUKAN header
 const sections = document.querySelectorAll('section');
 
 const observer = new IntersectionObserver(function (entries) {
@@ -23,6 +20,8 @@ const observer = new IntersectionObserver(function (entries) {
             entry.target.style.transform = 'translateY(0)';
         }
     });
+}, {
+    threshold: 0.05
 });
 
 sections.forEach(function (section) {
