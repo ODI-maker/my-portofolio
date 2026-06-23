@@ -25,12 +25,23 @@
                 </span>
             </div>
 
+            <!-- Tombol hamburger (hanya muncul di mobile) -->
             <button id="hamburger-btn"
                 class="md:hidden flex flex-col justify-center items-center gap-1.5 w-8 h-8 absolute right-6 top-5">
                 <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
                 <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
                 <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
             </button>
+
+            <ul id="nav-menu"
+                class="hidden md:flex flex-wrap justify-center gap-x-8 gap-y-2 list-none font-mono text-xs uppercase tracking-widest">
+                <li><a href="#about" class="text-slate-400 hover:text-[#fcd116] transition-colors">About</a></li>
+                <li><a href="#skills" class="text-slate-400 hover:text-[#fcd116] transition-colors">Skills</a></li>
+                <li><a href="#projects" class="text-slate-400 hover:text-[#fcd116] transition-colors">Projects</a></li>
+                <li><a href="#certificates"
+                        class="text-slate-400 hover:text-[#fcd116] transition-colors">Certificates</a></li>
+                <li><a href="#contact" class="text-slate-400 hover:text-[#fcd116] transition-colors">Contact</a></li>
+            </ul>
 
             <ul
                 class="flex flex-wrap justify-center gap-x-8 gap-y-2 list-none font-mono text-xs uppercase tracking-widest">
