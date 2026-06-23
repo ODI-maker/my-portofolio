@@ -25,6 +25,19 @@
 }
 
 /* ========================================== */
+/* 3. FIX SCROLL — SECTION TIDAK TERPOTONG NAVBAR */
+/* ========================================== */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Hero tidak perlu fade-in, langsung tampil */
+#hero {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* ========================================== */
 /* 2. ATURAN KHUSUS RESPONSIF LAYAR HP / MOBILE */
 /* ========================================== */
 @media (max-width: 768px) {

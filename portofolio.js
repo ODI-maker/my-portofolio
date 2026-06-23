@@ -10,8 +10,8 @@ window.addEventListener('scroll', function () {
 });
 
 // 2. Efek fade in saat scroll (Intersection Observer)
-// Hanya targetkan section, BUKAN header
-const sections = document.querySelectorAll('section');
+// Exclude #hero karena langsung visible saat load
+const sections = document.querySelectorAll('section:not(#hero)');
 
 const observer = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
@@ -21,7 +21,8 @@ const observer = new IntersectionObserver(function (entries) {
         }
     });
 }, {
-    threshold: 0.05
+    threshold: 0.05,
+    rootMargin: '-60px 0px 0px 0px'
 });
 
 sections.forEach(function (section) {
