@@ -118,5 +118,7 @@ section {
         padding-right: 20px !important;
         padding-top: 4rem !important;
         padding-bottom: 4rem !important;
+        position: relative !important;
+        z-index: 1 !important;
     }
 }
