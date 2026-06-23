@@ -33,3 +33,20 @@ sections.forEach(function (section) {
     section.style.zIndex = '1';            // ← dan ini
     observer.observe(section);
 });
+
+// 3. Hamburger menu toggle
+const hamburgerBtn = document.getElementById('hamburger-btn');
+const navMenu = document.getElementById('nav-menu');
+
+if (hamburgerBtn && navMenu) {
+    hamburgerBtn.addEventListener('click', function () {
+        navMenu.classList.toggle('open');
+    });
+
+    // Tutup menu saat salah satu link diklik
+    navMenu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            navMenu.classList.remove('open');
+        });
+    });
+}
