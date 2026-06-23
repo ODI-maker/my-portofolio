@@ -1,3 +1,6 @@
+/* ========================================== */
+/* 1. ATURAN GLOBAL & SCROLLBAR (DESKTOP + MOBILE) */
+/* ========================================== */
 ::-webkit-scrollbar {
     width: 10px;
 }
@@ -21,24 +24,26 @@
     color: #ffffff;
 }
 
+/* ========================================== */
+/* 2. ATURAN KHUSUS RESPONSIF LAYAR HP / MOBILE */
+/* ========================================== */
 @media (max-width: 768px) {
     
-    /* Memaksa navbar HP selalu diam terkunci di atas, tidak boleh tenggelam */
+    /* Memaksa navbar utama terkunci mutlak di atas layar HP */
     header {
-        position: -webkit-fixed !important;
-        /* Untuk Safari di iPhone */
         position: fixed !important;
         top: 0 !important;
         left: 0 !important;
         width: 100% !important;
-        z-index: 9999 !important;
-        /* Naikkan z-index biar gak kalah sama efek fade-in */
-
-        /* KODE KUNCI: Memaksa browser HP agar tidak menyembunyikan navbar saat scroll */
+        z-index: 9999 !important; /* Menaikkan lapisan agar tidak tertutup konten fade-in */
+        background-color: rgba(0, 20, 36, 0.95) !important; /* Menjaga kepekatan background navbar */
+        
+        /* Mengunci elemen agar tidak ikut tersembunyi oleh engine browser mobile */
         transform: translate3d(0, 0, 0) !important;
         -webkit-transform: translate3d(0, 0, 0) !important;
     }
 
+    /* Mengubah susunan isi navbar (Logo di atas, Link di bawahnya) */
     header .w-full {
         flex-direction: column !important;
         gap: 12px !important;
@@ -46,27 +51,22 @@
         text-align: center !important;
     }
 
+    /* Membuat menu teks berjejer rapi ke bawah / membungkus proporsional */
     header ul {
-        gap: 12px !important;
+        flex-direction: row !important; /* Mempertahankan baris melingkar */
         flex-wrap: wrap !important;
         justify-content: center !important;
+        gap: 12px !important;
     }
 
     header ul li a {
-        font-size: 10px !important;
+        font-size: 11px !important;
+        padding: 4px 6px !important;
     }
 
-    /* Aturan umum untuk semua section selain hero */
-    section {
-        padding-left: 20px !important;
-        padding-right: 20px !important;
-        padding-top: 4rem !important;
-        padding-bottom: 4rem !important;
-    }
-
-    /* Khusus posisi Hero di mobile dikunci longgar ke bawah agar tidak tertabrak navbar */
+    /* Memberikan ruang di atas section Hero agar teks profile tidak tertutup navbar */
     #hero {
-        padding-top: 16rem !important;
+        padding-top: 14rem !important;
         padding-left: 20px !important;
         padding-right: 20px !important;
     }
@@ -81,7 +81,9 @@
         max-width: 100% !important;
     }
 
-    #projects .space-y-6>div {
+    /* Optimasi responsive untuk bagian list project */
+    #projects .space-y-6 > a > div,
+    #projects .space-y-6 > div {
         flex-direction: column !important;
     }
 
@@ -92,5 +94,12 @@
 
     #projects .md\:w-3\/5 {
         width: 100% !important;
+    }
+
+    section {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        padding-top: 4rem !important;
+        padding-bottom: 4rem !important;
     }
 }
