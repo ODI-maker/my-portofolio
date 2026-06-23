@@ -39,7 +39,17 @@
         font-size: 10px !important; 
     }
 
+    /* Aturan umum untuk semua section selain hero */
+    section {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        padding-top: 4rem !important;
+        padding-bottom: 4rem !important;
+    }
+
+    /* KODE BARU: Khusus untuk Hero di mobile, kita paksa padding atasnya longgar (14rem) */
     #hero {
+        padding-top: 14rem !important; 
         padding-left: 20px !important;
         padding-right: 20px !important;
     }
@@ -52,13 +62,6 @@
     #hero p {
         font-size: 1rem !important;
         max-width: 100% !important;
-    }
-
-    section {
-        padding-left: 20px !important;
-        padding-right: 20px !important;
-        padding-top: 4rem !important;
-        padding-bottom: 4rem !important;
     }
 
     #projects .space-y-6 > div {
