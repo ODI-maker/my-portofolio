@@ -46,3 +46,9 @@
         font-size: 1.8rem !important;
     }
 }
+
+@media (max-width: 768px) {
+    #hero {
+        padding-top: 140px !important;
+    }
+}
