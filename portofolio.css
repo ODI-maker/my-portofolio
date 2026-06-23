@@ -71,8 +71,7 @@
 
     /* Memberikan ruang di atas section Hero agar teks profile tidak tertutup navbar */
     #hero {
-        /* Tambahkan padding-top agar tidak tertutup navbar */
-        padding-top: 200px !important; 
+        padding-top: 130px !important;
         padding-left: 20px !important;
         padding-right: 20px !important;
     }
