@@ -59,42 +59,29 @@ section {
         align-items: center !important;
     }
 
-    /* Mengatur kontainer menu agar bisa digeser horizontal dengan aman */
+    /* Mengatur menu agar otomatis turun ke bawah jika ruang layar sempit (Nampil Semua) */
     header ul {
         display: flex !important;
         flex-direction: row !important;
-        flex-wrap: nowrap !important;
-        justify-content: flex-start !important;
-        /* Supaya menu mulai berjejer dari kiri */
-        gap: 10px !important;
-        /* Jarak antar menu */
-        overflow-x: auto !important;
+        /* KUNCI UTAMA: flex-wrap dinaikkan menjadi wrap agar nampil semua ke bawah */
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        /* Susunan rata tengah agar rapi */
+        gap: 8px 12px !important;
+        /* Jarak antar tombol (atas-bawah 8px, kiri-kanan 12px) */
         width: 100% !important;
-
-        /* KUNCI PERBAIKAN: Beri padding dalam agar huruf 'About' & 'Contact' tidak kepotong layar */
-        padding-left: 16px !important;
-        padding-right: 16px !important;
-        padding-top: 6px !important;
-        padding-bottom: 6px !important;
-
-        /* Sembunyikan garis scrollbar bawaan browser HP */
-        -ms-overflow-style: none !important;
-        scrollbar-width: none !important;
-    }
-
-    /* Menghilangkan scrollbar di Chrome, Safari, dan Opera */
-    header ul::-webkit-scrollbar {
-        display: none !important;
+        overflow: visible !important;
+        /* Matikan fitur potong/geser */
+        padding: 4px 0 !important;
     }
 
     /* Mengatur tombol teks menu di dalam list */
     header ul li a {
         font-size: 11px !important;
-        /* Ukuran font ideal di HP */
+        /* Ukuran pas di layar HP */
         padding: 6px 10px !important;
-        /* Ruang sentuh tombol */
         white-space: nowrap !important;
-        /* Paksa teks tidak boleh patah ke bawah */
+        /* Teks menu tidak patah per kata */
         display: block !important;
     }
 
