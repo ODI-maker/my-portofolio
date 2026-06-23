@@ -11,43 +11,43 @@
 
 <body class="bg-[#001220] text-white font-sans min-h-screen relative">
 
-    <header class="fixed top-0 w-full bg-[#001424]/90 backdrop-blur-sm px-6 py-4 z-50 border-b border-slate-800">
-        <div class="w-full flex flex-row justify-between items-center">
+    <header class="fixed top-0 w-full bg-[#001424]/95 backdrop-blur-sm px-4 py-4 z-50 border-b border-slate-800">
+        <div class="w-full flex flex-row justify-between items-center max-w-7xl mx-auto">
 
-            <div class="flex items-center gap-5">
+            <div class="flex items-center gap-3 sm:gap-5">
                 <img src="https://www.redbullracing.com/_next/static/media/ORBR_logo_2026.4059dac5.svg"
-                    alt="Red Bull Racing Logo" class="h-10 w-auto object-contain select-none">
-                <div class="h-8 w-[1px] bg-slate-700 hidden sm:block"></div>
-                <span class="text-xl font-black tracking-tight uppercase italic text-white font-sans hidden sm:block">
+                    alt="Red Bull Racing Logo" class="h-8 sm:h-10 w-auto object-contain select-none">
+                <div class="h-6 sm:h-8 w-[1px] bg-slate-700"></div>
+                <span class="text-md sm:text-xl font-black tracking-tight uppercase italic text-white font-sans">
                     MUZARZA <span class="text-[#e10600]">88</span>
                 </span>
             </div>
 
             <button id="menu-toggle"
-                class="md:hidden flex flex-col gap-1 p-2 justify-center items-center focus:outline-none z-50">
-                <span class="w-1 h-1 bg-white rounded-full transition-all duration-300"></span>
-                <span class="w-1 h-1 bg-white rounded-full transition-all duration-300"></span>
-                <span class="w-1 h-1 bg-white rounded-full transition-all duration-300"></span>
+                class="md:hidden flex flex-col gap-1.5 p-2 justify-center items-center focus:outline-none z-50 bg-transparent border-none cursor-pointer">
+                <span class="w-6 h-0.5 bg-white transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-white transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-white transition-all duration-300"></span>
             </button>
 
             <nav id="nav-menu"
                 class="hidden md:block absolute md:static top-full left-0 w-full md:w-auto bg-[#001424] md:bg-transparent border-b border-slate-800 md:border-none px-6 py-4 md:p-0 transition-all duration-300">
                 <ul
-                    class="flex flex-col md:flex-row gap-6 md:gap-8 font-mono text-xs tracking-widest uppercase items-center">
+                    class="flex flex-col md:flex-row gap-4 md:gap-8 font-mono text-xs tracking-widest uppercase items-center">
                     <li><a href="#hero"
-                            class="text-slate-400 hover:text-[#fcd116] transition-colors block py-2 md:py-0">About</a>
+                            class="text-slate-400 hover:text-[#fcd116] transition-colors block py-2 md:py-0 w-full text-center">About</a>
                     </li>
                     <li><a href="#skills"
-                            class="text-slate-400 hover:text-[#fcd116] transition-colors block py-2 md:py-0">Skills</a>
+                            class="text-slate-400 hover:text-[#fcd116] transition-colors block py-2 md:py-0 w-full text-center">Skills</a>
                     </li>
                     <li><a href="#projects"
-                            class="text-slate-400 hover:text-[#fcd116] transition-colors block py-2 md:py-0">Projects</a>
+                            class="text-slate-400 hover:text-[#fcd116] transition-colors block py-2 md:py-0 w-full text-center">Projects</a>
                     </li>
                     <li><a href="#certificates"
-                            class="text-slate-400 hover:text-[#fcd116] transition-colors block py-2 md:py-0">Certificates</a>
+                            class="text-slate-400 hover:text-[#fcd116] transition-colors block py-2 md:py-0 w-full text-center">Certificates</a>
                     </li>
                     <li><a href="#contact"
-                            class="text-[#e10600] hover:text-white border border-[#e10600] hover:bg-[#e10600] px-4 py-2 rounded-none transition-all duration-300 inline-block my-2 md:my-0">Contact</a>
+                            class="text-[#e10600] hover:text-white border border-[#e10600] hover:bg-[#e10600] px-4 py-2 rounded-none transition-all duration-300 inline-block my-1 md:my-0 text-center w-full md:w-auto">Contact</a>
                     </li>
                 </ul>
             </nav>

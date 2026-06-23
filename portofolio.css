@@ -42,14 +42,14 @@ section {
 /* ========================================== */
 @media (max-width: 768px) {
 
-    /* Ketika tombol ditekan, kelas 'active' akan memaksa menu muncul */
+    /* Memaksa menu dropdown muncul ke bawah saat tombol garis tiga aktif */
     #nav-menu.active {
         display: block !important;
     }
 
-    /* Mengembalikan padding Hero agar pas, karena navbar mobile sekarang tipis & ringkas */
+    /* Penyesuaian ruang atas Hero agar pas di layar HP */
     #hero {
-        padding-top: 10rem !important;
+        padding-top: 8rem !important;
         padding-left: 20px !important;
         padding-right: 20px !important;
     }
@@ -64,7 +64,7 @@ section {
         max-width: 100% !important;
     }
 
-    /* Optimasi list project di layar hp */
+    /* Pengaturan list project responsif mobile */
     #projects .space-y-6>a>div,
     #projects .space-y-6>div {
         flex-direction: column !important;
