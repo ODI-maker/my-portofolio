@@ -1,3 +1,9 @@
+// Paksa header selalu di atas dan terlihat
+const header = document.querySelector('header');
+header.style.opacity = '1';
+header.style.zIndex = '9999';
+header.style.position = 'fixed';
+
 // 1. Efek navbar berubah saat di-scroll
 window.addEventListener('scroll', function () {
     const header = document.querySelector('header');
