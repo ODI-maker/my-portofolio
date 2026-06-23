@@ -33,3 +33,20 @@ sections.forEach(function (section) {
     section.style.zIndex = '1';            // ← dan ini
     observer.observe(section);
 });
+
+// 3. Logika Navigasi Tombol Titik Tiga (Mobile Hamburger Menu)
+const menuToggle = document.getElementById('menu-toggle');
+const navMenu = document.getElementById('nav-menu');
+const navLinks = document.querySelectorAll('#nav-menu a');
+
+// Fungsi untuk buka/tutup menu saat tombol titik tiga diklik
+menuToggle.addEventListener('click', function () {
+    navMenu.classList.toggle('active');
+});
+
+// Fungsi agar menu otomatis menutup setelah kita mengklik salah satu tujuan (About, Skill, dll)
+navLinks.forEach(function (link) {
+    link.addEventListener('click', function () {
+        navMenu.classList.remove('active');
+    });
+});

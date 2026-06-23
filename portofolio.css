@@ -42,51 +42,14 @@ section {
 /* ========================================== */
 @media (max-width: 768px) {
 
-    header {
-        position: fixed !important;
-        top: 0 !important;
-        left: 0 !important;
-        width: 100% !important;
-        z-index: 9999 !important;
-        background-color: rgba(0, 20, 36, 0.95) !important;
-        transform: translate3d(0, 0, 0) !important;
-        -webkit-transform: translate3d(0, 0, 0) !important;
-    }
-
-    header .w-full {
-        flex-direction: column !important;
-        gap: 8px !important;
-        align-items: center !important;
-    }
-
-    /* Mengatur menu agar otomatis turun ke bawah jika ruang layar sempit (Nampil Semua) */
-    header ul {
-        display: flex !important;
-        flex-direction: row !important;
-        /* KUNCI UTAMA: flex-wrap dinaikkan menjadi wrap agar nampil semua ke bawah */
-        flex-wrap: wrap !important;
-        justify-content: center !important;
-        /* Susunan rata tengah agar rapi */
-        gap: 8px 12px !important;
-        /* Jarak antar tombol (atas-bawah 8px, kiri-kanan 12px) */
-        width: 100% !important;
-        overflow: visible !important;
-        /* Matikan fitur potong/geser */
-        padding: 4px 0 !important;
-    }
-
-    /* Mengatur tombol teks menu di dalam list */
-    header ul li a {
-        font-size: 11px !important;
-        /* Ukuran pas di layar HP */
-        padding: 6px 10px !important;
-        white-space: nowrap !important;
-        /* Teks menu tidak patah per kata */
+    /* Ketika tombol ditekan, kelas 'active' akan memaksa menu muncul */
+    #nav-menu.active {
         display: block !important;
     }
 
+    /* Mengembalikan padding Hero agar pas, karena navbar mobile sekarang tipis & ringkas */
     #hero {
-        padding-top: 200px !important;
+        padding-top: 10rem !important;
         padding-left: 20px !important;
         padding-right: 20px !important;
     }
@@ -101,6 +64,7 @@ section {
         max-width: 100% !important;
     }
 
+    /* Optimasi list project di layar hp */
     #projects .space-y-6>a>div,
     #projects .space-y-6>div {
         flex-direction: column !important;
@@ -120,7 +84,5 @@ section {
         padding-right: 20px !important;
         padding-top: 4rem !important;
         padding-bottom: 4rem !important;
-        position: relative !important;
-        z-index: 1 !important;
     }
 }
