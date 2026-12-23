@@ -39,9 +39,11 @@ const menuToggle = document.getElementById('menu-toggle');
 const navMenu = document.getElementById('nav-menu');
 const navLinks = document.querySelectorAll('#nav-menu a');
 
+if (menuToggle && navMenu) {
 // Fungsi untuk buka/tutup menu saat tombol titik tiga diklik
 menuToggle.addEventListener('click', function () {
     navMenu.classList.toggle('active');
+    menuToggle.setAttribute('aria-expanded', navMenu.classList.contains('active'));
 });
 
 // Fungsi agar menu otomatis menutup setelah kita mengklik salah satu tujuan (About, Skill, dll)
@@ -50,3 +52,41 @@ navLinks.forEach(function (link) {
         navMenu.classList.remove('active');
     });
 });
+}
+
+// Lightbox sertifikat: klik gambar untuk lihat ukuran penuh
+const lightbox = document.getElementById('lightbox');
+
+if (lightbox) {
+    const lightboxImg = lightbox.querySelector('img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+
+    document.querySelectorAll('#certificates img').forEach(function (img) {
+        img.addEventListener('click', function () {
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightboxTitle.textContent = img.alt;
+            lightbox.showModal();
+        });
+    });
+
+    document.getElementById('lightbox-close').addEventListener('click', function () {
+        lightbox.close();
+    });
+
+    lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) {
+            lightbox.close();
+        }
+    });
+}
+
+// Angka 88 menyala saat foto diketuk (HP) / diklik
+const heroPhoto = document.querySelector('.hero-photo-wrap');
+const heroNumber = document.querySelector('.hero-number');
+
+if (heroPhoto && heroNumber) {
+    heroPhoto.addEventListener('click', function () {
+        heroNumber.classList.toggle('menyala');
+    });
+}

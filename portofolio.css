@@ -1,3 +1,107 @@
+body {
+    font-family: 'Archivo', sans-serif !important;
+}
+
+h1, h2, h3 {
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+.font-mono {
+    font-family: 'IBM Plex Mono', monospace !important;
+}
+
+#hero {
+    background:
+        radial-gradient(900px 480px at 85% -10%, rgba(225, 6, 0, 0.16), transparent 60%),
+        linear-gradient(180deg, #001424 0%, #000c16 100%);
+}
+
+#hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        115deg,
+        transparent 0 46px,
+        rgba(120, 170, 210, 0.05) 46px 47px
+    );
+}
+
+#hero > div:not(.hero-number) {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-number {
+    position: absolute;
+    right: -2%;
+    top: 6%;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700;
+    font-size: clamp(220px, 34vw, 460px);
+    line-height: 0.85;
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgba(252, 209, 22, 0.18);
+    pointer-events: none;
+    user-select: none;
+}
+
+#hero img {
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% calc(100% - 34px),
+        calc(100% - 34px) 100%,
+        0 100%
+    );
+    filter: saturate(1.05) contrast(1.03);
+}
+
+.hero-btn {
+    clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+}
+
+.hero-meta {
+    margin-top: 64px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid #14334d;
+    border-bottom: 1px solid #14334d;
+}
+
+.hero-meta div {
+    padding: 16px 20px;
+    border-left: 1px solid rgba(120, 170, 210, 0.16);
+}
+
+.hero-meta div:first-child {
+    border-left: none;
+    padding-left: 0;
+}
+
+.hero-meta dt {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: #7d93a8;
+}
+
+.hero-meta dd {
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+    text-transform: uppercase;
+    margin-top: 3px;
+}
+
+@media (max-width: 768px) {
+    .hero-meta {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
 /* ========================================== */
 /* 1. ATURAN GLOBAL & SCROLLBAR (DESKTOP + MOBILE) */
 /* ========================================== */
@@ -84,5 +188,88 @@ section {
         padding-right: 20px !important;
         padding-top: 4rem !important;
         padding-bottom: 4rem !important;
+    }
+}
+
+#certificates img {
+    cursor: zoom-in;
+}
+
+.lightbox {
+    border: 1px solid #14334d;
+    background: #001424;
+    color: #f2f6fa;
+    padding: 0;
+    max-width: min(920px, 92vw);
+    width: 100%;
+}
+
+.lightbox::backdrop {
+    background: rgba(0, 5, 10, 0.86);
+}
+
+.lightbox img {
+    width: 100%;
+    max-height: 78vh;
+    object-fit: contain;
+    background: #ffffff;
+}
+
+.lightbox-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 18px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+}
+
+#lightbox-close {
+    background: #e10600;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 10px 16px;
+}
+
+#lightbox-close:hover {
+    background: #fcd116;
+    color: #001220;
+}
+
+.f1-card-glow:hover {
+    box-shadow: 0 0 15px rgba(252, 209, 22, 0.2);
+}
+
+.hero-number {
+    transition: -webkit-text-stroke-color 0.35s ease, filter 0.35s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    #hero:has(.hero-photo-wrap:hover) .hero-number {
+        -webkit-text-stroke-color: rgba(252, 209, 22, 0.65);
+        filter: drop-shadow(0 0 18px rgba(252, 209, 22, 0.45));
+    }
+}
+
+.hero-number.menyala {
+    -webkit-text-stroke-color: rgba(252, 209, 22, 0.65);
+    filter: drop-shadow(0 0 18px rgba(252, 209, 22, 0.45));
+}
+
+.hero-photo-wrap {
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .hero-number {
+        top: 44%;
+        right: -6%;
+        font-size: clamp(180px, 52vw, 240px);
     }
 }
